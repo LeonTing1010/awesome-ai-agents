@@ -2636,6 +2636,32 @@ Sweep is a Github assistant the helps fix small bugs and implement small feature
 
 </details>
 
+## [Tap](https://taprun.dev)
+Local-first browser automation MCP — forge once, replay forever at zero runtime LLM cost
+
+<details>
+
+### Category
+Browser automation, Build-your-own, Productivity, General purpose
+
+### Description
+- Local-first: AI compiles a plan from URL × intent **at capture time**; the runtime replays it deterministically in your authenticated Chrome with **zero LLM tokens at run-time** (11-op closed union)
+- Credentials never leave the machine — by architecture, not policy
+- Works with Claude Code, Cursor, Cline, Windsurf, or any MCP host
+- Two runtimes: real Chrome (your live login sessions) or headless Playwright
+- 200+ community taps across 60+ sites: GitHub, HN, Reddit, Twitter, YouTube, Bilibili, Zhihu, and more
+- Drift detection via per-op `expect` predicates; re-capture heals broken plans
+- License: MIT (Chrome extension + spec + npm packages); CLI binary free during v0.x
+
+### Links
+- [Homepage](https://taprun.dev)
+- [GitHub](https://github.com/LeonTing1010/tap)
+- [Tap Skills (community taps)](https://github.com/LeonTing1010/tap-skills)
+- [Spec](https://taprun.dev/spec/plan-v1/)
+
+</details>
+
+
 ## [Taxy AI](https://github.com/TaxyAI/browser-extension)
 Taxy AI is a full browser automation
 
